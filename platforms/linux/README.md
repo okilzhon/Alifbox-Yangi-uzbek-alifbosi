@@ -71,7 +71,7 @@ Ish stolida alohida tekshirish uchun GTK va Qt muharririda, brauzerda hamda Tele
 | Muhit | IBus | Fcitx5 |
 | --- | --- | --- |
 | Debian 13 ARM64, Docker, Xvfb va D-Bus | Paket o‘rnatildi, yozish sinovi o‘tdi, paket olib tashlandi | Paket o‘rnatildi, yozish sinovi o‘tdi, paket olib tashlandi |
-| Debian x86-64 | CI tayyor, natija kutilmoqda | CI tayyor, natija kutilmoqda |
+| Debian 13 x86-64, GitHub CI, Docker, Xvfb va D-Bus | Paket o‘rnatildi, yozish sinovi o‘tdi, paket olib tashlandi | Paket o‘rnatildi, yozish sinovi o‘tdi, paket olib tashlandi |
 | Ubuntu, Fedora, Wayland va haqiqiy ish stoli ilovalari | Tekshirilmagan | Tekshirilmagan |
 
 IBus 1.5.32 sinovida yangi kontekst uchun faqat standart FREE_FORM va nol hint berilganda xizmatga maydon turi xabari kelmadi. AlifboX bunday maydonda tugmalarni o‘tkazib yubordi. FREE_FORM bilan SPELLCHECK yoki aniq ALPHA xabari kelganda avtomatik rejim ishladi. Fcitx5 sinovida yolg‘iz Preedit yetarli bo‘lmadi, Preedit va Alpha birga berilganda avtomatik rejim ishladi.

@@ -2,9 +2,13 @@
 
 O‘zbek yozuvini platformalararo o‘girish loyihasi. Rust yadrosi 0.1.0 ikkala lotin profili orasida matnni o‘giradi. Imlo misollari til mutaxassisi ko‘rigini kutmoqda.
 
-> **Sinov bosqichi.** Imlo qoidalarini til mutaxassisi hali tasdiqlamagan. Klaviaturalar haqiqiy qurilmalarda sinalmagan, tayyor paketlar raqamli imzosiz. Muhim matnlarda natijani o‘zingiz tekshiring.
+> **Sinov bosqichi.** Imlo qoidalarini til mutaxassisi hali tasdiqlamagan. Klaviaturalar haqiqiy qurilmalarda sinalmagan. Windows, macOS va Linux paketlarida ishonchli raqamli imzo yo‘q, Android APK loyiha kaliti bilan imzolangan. Muhim matnlarda natijani o‘zingiz tekshiring.
 
 [Asosiy loyiha hujjati va arxitektura topshirig‘i](ALIFBOX_PROJECT.md)
+
+## Yuklab olish
+
+Android, Windows, macOS va Linux uchun tayyor paketlar va o‘rnatish yo‘riqnomasi: [v0.1.0-beta relizi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta). Reliz raqami (`v0.1.0-beta`) butun loyihaga tegishli. Har bir paketning o‘z versiyasi bor: Android ilovasi 0.2.2, Linux paketlari va Rust yadrosi 0.1.0. Ular alohida yangilanadi.
 
 ## Rust yadrosi
 
