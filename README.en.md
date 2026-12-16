@@ -29,10 +29,10 @@ Your text does not leave your device.
 </p>
 
 <p align="center">
-  <a href="#how-it-works">How it works</a> ·
-  <a href="#examples">Examples</a> ·
   <a href="#download">Download</a> ·
   <a href="#installation">Installation</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#examples">Examples</a> ·
   <a href="#privacy">Privacy</a> ·
   <a href="#faq">FAQ</a> ·
   <a href="#roadmap">Roadmap</a> ·
@@ -40,61 +40,20 @@ Your text does not leave your device.
 </p>
 
 > [!WARNING]
-> **Beta stage.** A linguist has not yet approved the spelling rules. The 2026 script is used here as a proposal, and AlifboX is not an official source. The keyboards have been tested only on an emulator, in a container and on one Mac. Windows, macOS and Linux packages do not have a trusted digital signature, so your system may show a warning. The Android APK is signed with the project key. Check results yourself in important texts.
-
-## How it works
-
-1. You type in the usual spelling: `o‘`, `g‘`, `sh`, `ch`.
-2. When you press Space, AlifboX converts the word to the new letters: `ö`, `ğ`, `ş`, `ç`. The web converter converts the whole text as you type.
-3. Links, email addresses, names starting with @, and words that mix Latin and Cyrillic letters are not changed. Uncertain spots are flagged in the web converter.
-
-<p align="center">
-  <img src="docs/assets/demo-web.gif" width="760" alt="Web converter: on the left, text in the 1995 script; on the right, the 2026 script that appears as you type">
-  <br><sub>Web converter. Text typed on the left appears immediately in the 2026 script on the right.</sub>
-</p>
-
-<p align="center">
-  <img src="docs/assets/android-keyboard.png" width="280" alt="Android keyboard: Uzbek quick keys and sample text çoy şahar o‘zbek in the test field">
-  <br><sub>Android keyboard. The top row has Uzbek quick keys.</sub>
-</p>
-
-## Examples
-
-Only four letters change. The rest stay as they are.
-
-| 1995 | 2026 |
-|:---:|:---:|
-| Oʻ oʻ | Ö ö |
-| Gʻ gʻ | Ğ ğ |
-| Sh sh | Ş ş |
-| Ch ch | Ç ç |
-
-| Before (1995) | After (2026) |
-|---|---|
-| O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
-| G'isht va cho‘l | Ğişt va çöl |
-| maʼno, Isʼhoq | maʼno, Isʼhoq (the tutuq sign is kept) |
-| https://example.org/shahar | https://example.org/shahar (links are not changed) |
-
-The reverse direction also works:
-
-| Before (2026) | After (1995) |
-|---|---|
-| ÇOY, Şahar | CHOY, Shahar |
-| Özbekiston uçun | Oʻzbekiston uchun |
-
-The examples come from the [test set](tests/corpus/latin.jsonl) and are waiting for review by a linguist. All rules: [docs/rules-uz-latn.md](docs/rules-uz-latn.md).
+> **Beta.** A linguist has not yet approved the spelling rules: the 2026 script is used as a proposal, and AlifboX is not an official source. The keyboards were tested only on an emulator, in a container and on one Mac. Windows, macOS and Linux packages have no trusted digital signature; the Android APK is signed with the project key. Check important text yourself.
 
 ## Download
 
-| Platform | What it is | Version | Download | Test status |
-|---|---|---|---|---|
-| **Web** | Browser-based converter, also works offline | — | [Open the site](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/) | Automatic tests in Chromium, WebKit and Firefox |
-| **Android** 7.0+ | System keyboard | 0.2.2 | [APK](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Android.apk) | Automatic tests on an emulator. Not tested on a phone |
-| **Windows** 10, 11 | Keyboard (TSF) | 0.1.0 | [x64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-x64.zip) · [ARM64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-ARM64.zip) | Not yet tested on Windows |
-| **macOS** 13+, Apple Silicon | Converter window and keyboard | 0.1.0 | [Converter app](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip) · [Keyboard](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip) | Automatic tests and manual testing on one Mac |
-| **Linux** Debian 13 | IBus and Fcitx5 keyboard | 0.1.0 | IBus: [amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb) · [arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)<br>Fcitx5: [amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb) · [arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb) | Automatic tests in a Debian 13 container |
-| **iOS** 16+ | Keyboard extension | — | No ready package. [Build with Xcode](platforms/ios/README.md) | Logic tests passed, full testing not done |
+| Platform | Download | Test status |
+|---|---|---|
+| <img src="docs/assets/icons/web.svg" width="16" height="16" alt=""> **Web**<br><sub>In the browser · works offline</sub> | **[Open the site](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/)** | Automatic: Chromium, WebKit, Firefox |
+| <img src="https://cdn.simpleicons.org/android/6e7781" width="16" height="16" alt=""> **Android** 7.0+<br><sub>Keyboard · 0.2.2</sub> | **[APK](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Android.apk)** | Automatic on an emulator. Not tested on a phone |
+| <img src="docs/assets/icons/windows.svg" width="16" height="16" alt=""> **Windows** 10, 11<br><sub>Keyboard (TSF) · 0.1.0</sub> | **[x64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-x64.zip)** · **[ARM64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-ARM64.zip)** | Not yet tested on Windows |
+| <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **macOS** 13+<br><sub>Apple Silicon · 0.1.0</sub> | **[Keyboard](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip)**<br>**[Converter window](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip)** | Automatic, plus manual on one Mac |
+| <img src="https://cdn.simpleicons.org/linux/6e7781" width="16" height="16" alt=""> **Linux**<br><sub>Debian 13 · 0.1.0</sub> | IBus: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)**<br>Fcitx5: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb)** | Automatic in a Debian 13 container |
+| <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **iOS** 16+<br><sub>Keyboard extension</sub> | No ready package.<br>[Build with Xcode](platforms/ios/README.md) | Logic tests only |
+
+**Which file?** Windows: x64 for Intel or AMD PCs, ARM64 for PCs with an ARM processor. Linux: pick IBus or Fcitx5, whichever your desktop uses, and the architecture that `dpkg --print-architecture` shows.
 
 All files and SHA-256 checksums: [v0.1.0-beta release](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta). The release number (`v0.1.0-beta`) applies to the whole project. Each package has its own version: the Android app is 0.2.2, and the Linux packages and the Rust core are 0.1.0. They are updated separately.
 
@@ -154,6 +113,49 @@ Then select AlifboX from the input method menu. On Ubuntu and other distribution
 
 There is no ready package yet. You can build and install it yourself in Xcode: [iOS guide](platforms/ios/README.md).
 </details>
+
+## How it works
+
+1. You type in the usual spelling: `o‘`, `g‘`, `sh`, `ch`.
+2. When you press Space, AlifboX converts the word to the new letters: `ö`, `ğ`, `ş`, `ç`. The web converter converts the whole text as you type.
+3. Links, email addresses, names starting with @, and words that mix Latin and Cyrillic letters are not changed. Uncertain spots are flagged in the web converter.
+
+<p align="center">
+  <img src="docs/assets/demo-web.gif" width="760" alt="Web converter: on the left, text in the 1995 script; on the right, the 2026 script that appears as you type">
+  <br><sub>Web converter. Text typed on the left appears immediately in the 2026 script on the right.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/assets/android-keyboard.png" width="280" alt="Android keyboard: Uzbek quick keys and sample text çoy şahar o‘zbek in the test field">
+  <br><sub>Android keyboard. The top row has Uzbek quick keys.</sub>
+</p>
+
+## Examples
+
+Only four letters change. The rest stay as they are.
+
+| 1995 | 2026 |
+|:---:|:---:|
+| Oʻ oʻ | Ö ö |
+| Gʻ gʻ | Ğ ğ |
+| Sh sh | Ş ş |
+| Ch ch | Ç ç |
+
+| Before (1995) | After (2026) |
+|---|---|
+| O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
+| G'isht va cho‘l | Ğişt va çöl |
+| maʼno, Isʼhoq | maʼno, Isʼhoq (the tutuq sign is kept) |
+| https://example.org/shahar | stays the same (link) |
+
+The reverse direction also works:
+
+| Before (2026) | After (1995) |
+|---|---|
+| ÇOY, Şahar | CHOY, Shahar |
+| Özbekiston uçun | Oʻzbekiston uchun |
+
+The examples come from the [test set](tests/corpus/latin.jsonl) and are waiting for review by a linguist. All rules: [docs/rules-uz-latn.md](docs/rules-uz-latn.md).
 
 ## Privacy
 

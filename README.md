@@ -29,10 +29,10 @@ Matn qurilmangizdan chiqmaydi.
 </p>
 
 <p align="center">
-  <a href="#qanday-ishlaydi">Qanday ishlaydi</a> ·
-  <a href="#misollar">Misollar</a> ·
   <a href="#yuklab-olish">Yuklab olish</a> ·
   <a href="#ornatish">O‘rnatish</a> ·
+  <a href="#qanday-ishlaydi">Qanday ishlaydi</a> ·
+  <a href="#misollar">Misollar</a> ·
   <a href="#maxfiylik">Maxfiylik</a> ·
   <a href="#savol-javob">Savol-javob</a> ·
   <a href="#yol-xaritasi">Yo‘l xaritasi</a> ·
@@ -40,61 +40,20 @@ Matn qurilmangizdan chiqmaydi.
 </p>
 
 > [!WARNING]
-> **Sinov bosqichi (beta).** Imlo qoidalarini til mutaxassisi hali tasdiqlamagan. 2026 yozuvi bu yerda taklif sifatida ishlatiladi, AlifboX rasmiy manba emas. Klaviaturalar faqat emulyator, konteyner va bitta Mac’da sinalgan. Windows, macOS va Linux paketlarida ishonchli raqamli imzo yo‘q, shuning uchun tizim ogohlantirish ko‘rsatishi mumkin. Android APK loyiha kaliti bilan imzolangan. Muhim matnlarda natijani o‘zingiz tekshiring.
-
-## Qanday ishlaydi
-
-1. Odatdagi yozuvda yozasiz: `o‘`, `g‘`, `sh`, `ch`.
-2. Bo‘sh joy bosilganda AlifboX so‘zni yangi harflarga o‘giradi: `ö`, `ğ`, `ş`, `ç`. Veb-konvertor esa butun matnni yozish paytida o‘giradi.
-3. Havolalar, e-pochta manzillari, @ bilan boshlanadigan nomlar va aralash yozuvli so‘zlar o‘zgarmaydi. Shubhali joylar veb-konvertorda belgilanadi.
-
-<p align="center">
-  <img src="docs/assets/demo-web.gif" width="760" alt="Veb-konvertor: chapda 1995 yozuvidagi matn, o‘ngda yozish paytida paydo bo‘ladigan 2026 yozuvi">
-  <br><sub>Veb-konvertor. Chapda yozilgan matn o‘ngda darhol 2026 yozuvida chiqadi.</sub>
-</p>
-
-<p align="center">
-  <img src="docs/assets/android-keyboard.png" width="280" alt="Android klaviaturasi: o‘zbekcha tezkor tugmalar va sinov maydonida çoy şahar o‘zbek matni">
-  <br><sub>Android klaviaturasi. Yuqori qatorda o‘zbekcha tezkor tugmalar bor.</sub>
-</p>
-
-## Misollar
-
-Faqat to‘rtta harf o‘zgaradi, qolganlari o‘z holicha qoladi.
-
-| 1995 | 2026 |
-|:---:|:---:|
-| Oʻ oʻ | Ö ö |
-| Gʻ gʻ | Ğ ğ |
-| Sh sh | Ş ş |
-| Ch ch | Ç ç |
-
-| Avval (1995) | Keyin (2026) |
-|---|---|
-| O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
-| G'isht va cho‘l | Ğişt va çöl |
-| maʼno, Isʼhoq | maʼno, Isʼhoq (tutuq belgisi saqlanadi) |
-| https://example.org/shahar | https://example.org/shahar (havola o‘zgarmaydi) |
-
-Teskari yo‘nalish ham bor:
-
-| Avval (2026) | Keyin (1995) |
-|---|---|
-| ÇOY, Şahar | CHOY, Shahar |
-| Özbekiston uçun | Oʻzbekiston uchun |
-
-Misollar [sinov to‘plamidan](tests/corpus/latin.jsonl) olingan va til mutaxassisi ko‘rigini kutmoqda. Barcha qoidalar: [docs/rules-uz-latn.md](docs/rules-uz-latn.md).
+> **Beta.** Imlo qoidalarini til mutaxassisi hali tasdiqlamagan: 2026 yozuvi taklif sifatida ishlatiladi, AlifboX rasmiy manba emas. Klaviaturalar faqat emulyator, konteyner va bitta Mac’da sinalgan. Windows, macOS va Linux paketlarida ishonchli imzo yo‘q, Android APK loyiha kaliti bilan imzolangan. Muhim matnni o‘zingiz tekshiring.
 
 ## Yuklab olish
 
-| Platforma | Nima | Versiya | Yuklab olish | Sinov holati |
-|---|---|---|---|---|
-| **Web** | Brauzerdagi konvertor, internetsiz ham ishlaydi | — | [Saytni ochish](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/) | Chromium, WebKit va Firefox’da avtomatik sinov |
-| **Android** 7.0+ | Tizim klaviaturasi | 0.2.2 | [APK](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Android.apk) | Emulyatorda avtomatik sinov. Telefonda sinalmagan |
-| **Windows** 10, 11 | Klaviatura (TSF) | 0.1.0 | [x64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-x64.zip) · [ARM64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-ARM64.zip) | Windows’da hali sinalmagan |
-| **macOS** 13+, Apple Silicon | Matn o‘girish oynasi va klaviatura | 0.1.0 | [Oyna](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip) · [Klaviatura](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip) | Avtomatik sinovlar va bitta Mac’da qo‘lda sinov |
-| **Linux** Debian 13 | IBus va Fcitx5 klaviaturasi | 0.1.0 | IBus: [amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb) · [arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)<br>Fcitx5: [amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb) · [arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb) | Debian 13 konteynerida avtomatik sinov |
-| **iOS** 16+ | Klaviatura kengaytmasi | — | Tayyor paket yo‘q. [Xcode orqali yig‘ish](platforms/ios/README.md) | Mantiq sinovlari o‘tgan, to‘liq sinov qilinmagan |
+| Platforma | Yuklab olish | Sinov holati |
+|---|---|---|
+| <img src="docs/assets/icons/web.svg" width="16" height="16" alt=""> **Web**<br><sub>Brauzerda · oflayn ham ishlaydi</sub> | **[Saytni ochish](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/)** | Avtomatik: Chromium, WebKit, Firefox |
+| <img src="https://cdn.simpleicons.org/android/6e7781" width="16" height="16" alt=""> **Android** 7.0+<br><sub>Klaviatura · 0.2.2</sub> | **[APK](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Android.apk)** | Emulyatorda avtomatik. Telefonda sinalmagan |
+| <img src="docs/assets/icons/windows.svg" width="16" height="16" alt=""> **Windows** 10, 11<br><sub>Klaviatura (TSF) · 0.1.0</sub> | **[x64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-x64.zip)** · **[ARM64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-ARM64.zip)** | Windows’da hali sinalmagan |
+| <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **macOS** 13+<br><sub>Apple Silicon · 0.1.0</sub> | **[Klaviatura](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip)**<br>**[O‘girish oynasi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip)** | Avtomatik va bitta Mac’da qo‘lda |
+| <img src="https://cdn.simpleicons.org/linux/6e7781" width="16" height="16" alt=""> **Linux**<br><sub>Debian 13 · 0.1.0</sub> | IBus: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)**<br>Fcitx5: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb)** | Debian 13 konteynerida avtomatik |
+| <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **iOS** 16+<br><sub>Klaviatura kengaytmasi</sub> | Tayyor paket yo‘q.<br>[Xcode orqali yig‘ish](platforms/ios/README.md) | Faqat mantiq sinovlari |
+
+**Qaysi fayl?** Windows: Intel yoki AMD kompyuter uchun x64, ARM protsessorli kompyuter uchun ARM64. Linux: ish stolingizda IBus yoki Fcitx5 qaysi biri ishlasa, o‘shani va `dpkg --print-architecture` ko‘rsatgan arxitekturani tanlang.
 
 Barcha fayllar va SHA-256 nazorat yig‘indilari: [v0.1.0-beta relizi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta). Reliz raqami (`v0.1.0-beta`) butun loyihaga tegishli. Har bir paketning o‘z versiyasi bor: Android ilovasi 0.2.2, Linux paketlari va Rust yadrosi 0.1.0. Ular alohida yangilanadi.
 
@@ -154,6 +113,49 @@ So‘ng kiritish usuli menyusidan AlifboX’ni tanlang. Ubuntu va boshqa distrib
 
 Tayyor paket hali yo‘q. Xcode’da o‘zingiz yig‘ib o‘rnatishingiz mumkin: [iOS yo‘riqnomasi](platforms/ios/README.md).
 </details>
+
+## Qanday ishlaydi
+
+1. Odatdagi yozuvda yozasiz: `o‘`, `g‘`, `sh`, `ch`.
+2. Bo‘sh joy bosilganda AlifboX so‘zni yangi harflarga o‘giradi: `ö`, `ğ`, `ş`, `ç`. Veb-konvertor esa butun matnni yozish paytida o‘giradi.
+3. Havolalar, e-pochta manzillari, @ bilan boshlanadigan nomlar va aralash yozuvli so‘zlar o‘zgarmaydi. Shubhali joylar veb-konvertorda belgilanadi.
+
+<p align="center">
+  <img src="docs/assets/demo-web.gif" width="760" alt="Veb-konvertor: chapda 1995 yozuvidagi matn, o‘ngda yozish paytida paydo bo‘ladigan 2026 yozuvi">
+  <br><sub>Veb-konvertor. Chapda yozilgan matn o‘ngda darhol 2026 yozuvida chiqadi.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/assets/android-keyboard.png" width="280" alt="Android klaviaturasi: o‘zbekcha tezkor tugmalar va sinov maydonida çoy şahar o‘zbek matni">
+  <br><sub>Android klaviaturasi. Yuqori qatorda o‘zbekcha tezkor tugmalar bor.</sub>
+</p>
+
+## Misollar
+
+Faqat to‘rtta harf o‘zgaradi, qolganlari o‘z holicha qoladi.
+
+| 1995 | 2026 |
+|:---:|:---:|
+| Oʻ oʻ | Ö ö |
+| Gʻ gʻ | Ğ ğ |
+| Sh sh | Ş ş |
+| Ch ch | Ç ç |
+
+| Avval (1995) | Keyin (2026) |
+|---|---|
+| O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
+| G'isht va cho‘l | Ğişt va çöl |
+| maʼno, Isʼhoq | maʼno, Isʼhoq (tutuq belgisi saqlanadi) |
+| https://example.org/shahar | o‘zgarishsiz qoladi (havola) |
+
+Teskari yo‘nalish ham bor:
+
+| Avval (2026) | Keyin (1995) |
+|---|---|
+| ÇOY, Şahar | CHOY, Shahar |
+| Özbekiston uçun | Oʻzbekiston uchun |
+
+Misollar [sinov to‘plamidan](tests/corpus/latin.jsonl) olingan va til mutaxassisi ko‘rigini kutmoqda. Barcha qoidalar: [docs/rules-uz-latn.md](docs/rules-uz-latn.md).
 
 ## Maxfiylik
 
