@@ -1,12 +1,12 @@
 # AlifboX Sans
 
-O‘zbek lotin yozuvi uchun ochiq veb-shrift. Yangi (2026) va eski (1995) imloning barcha harflari bor: **Ç Ğ Ö Ş**, **ʻ ʼ**. Asosi [Inter 4.1](https://github.com/rsms/inter). Undan o‘zbek matniga kerakli 385 belgi olingan va shrift qayta nomlangan. Bitta fayl barcha qalinliklarni beradi: 100 dan 900 gacha.
+O‘zbek lotin yozuvi uchun ochiq veb-shrift. Yangi (2026) va eski (1995) imloning barcha harflari bor: **Ç Ğ Ö Ş**, **ʻ ʼ**. Asosi [Inter 4.1](https://github.com/rsms/inter). Undan o‘zbek matniga kerakli 391 belgi olingan va shrift qayta nomlangan. Bitta fayl barcha qalinliklarni beradi: 100 dan 900 gacha.
 
 [Namuna sahifa](demo.html): yuklab oling va brauzerda oching.
 
 | Fayl | Nima uchun |
 |---|---|
-| `AlifboxSans-Variable.woff2`, `AlifboxSans-Variable-Italic.woff2` | Saytlar uchun. 99 KB va 109 KB |
+| `AlifboxSans-Variable.woff2`, `AlifboxSans-Variable-Italic.woff2` | Saytlar uchun. 100 KB va 110 KB |
 | `AlifboxSans-Variable.ttf`, `AlifboxSans-Variable-Italic.ttf` | Kompyuterga o‘rnatish: Figma, Word, Photoshop |
 | `alifbox-sans.css` | Saytga ulash uchun tayyor CSS |
 | `OFL.txt` | Litsenziya |
@@ -54,7 +54,7 @@ Shrift ichida «sh» ni «ş» qilib ko‘rsatish ataylab qilinmagan. Unda ekran
 
 ## Qamrov
 
-Asosiy lotin, Latin-1, Latin Extended-A harflari, ʻ ʼ ‘ ’, konvertor qabul qiladigan Ș ș Ǧ ǧ variantlari, ajratilgan diakritik belgilar, tirelar, qo‘shtirnoqlar « » “ ” „, № € ™, oddiy strelkalar va ≤ ≥ ≠ ≈. Kirill harflari yo‘q. Ular uchraganda brauzer ro‘yxatdagi keyingi shriftni ishlatadi.
+Asosiy lotin, Latin-1, Latin Extended-A harflari, ʻ ʼ ‘ ’, konvertor qabul qiladigan Ș ș Ǧ ǧ variantlari, ajratilgan diakritik belgilar, tirelar, qo‘shtirnoqlar « » “ ” „, № € ™, oddiy strelkalar (↗ ham), ≤ ≥ ≠ ≈. Kirill harflari yo‘q. Ular uchraganda brauzer ro‘yxatdagi keyingi shriftni ishlatadi.
 
 Sinov: Chromium, WebKit va Firefox namuna sahifani shu shrift bilan ko‘rsatdi. Chromium’da sahifadagi har bir belgi zaxira shriftga o‘tmasdan AlifboX Sans bilan chizildi.
 
