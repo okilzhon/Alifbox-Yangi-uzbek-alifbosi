@@ -50,7 +50,7 @@ Matn qurilmangizdan chiqmaydi.
 | <img src="https://cdn.simpleicons.org/android/6e7781" width="16" height="16" alt=""> **Android** 7.0+<br><sub>Klaviatura · 0.2.2</sub> | **[APK](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Android.apk)** | Emulyatorda avtomatik. Telefonda sinalmagan |
 | <img src="docs/assets/icons/windows.svg" width="16" height="16" alt=""> **Windows** 10, 11<br><sub>Klaviatura (TSF) · 0.1.0</sub> | **[x64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-x64.zip)** · **[ARM64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-ARM64.zip)** | Windows’da hali sinalmagan |
 | <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **macOS** 13+<br><sub>Apple Silicon · 0.1.0</sub> | **[Klaviatura](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip)**<br>**[O‘girish oynasi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip)** | Avtomatik va bitta Mac’da qo‘lda |
-| <img src="https://cdn.simpleicons.org/linux/6e7781" width="16" height="16" alt=""> **Linux**<br><sub>Debian 13 · 0.1.0</sub> | IBus: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)**<br>Fcitx5: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb)** | Debian 13 konteynerida avtomatik |
+| <img src="https://cdn.simpleicons.org/linux/6e7781" width="16" height="16" alt=""> **Linux**<br><sub>Debian 13 · 0.1.0</sub> | IBus: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)**<br>Fcitx5: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb)** | Debian 13 konteynerda avtomatik |
 | <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **iOS** 16+<br><sub>Klaviatura kengaytmasi</sub> | Tayyor paket yo‘q.<br>[Xcode orqali yig‘ish](platforms/ios/README.md) | Faqat mantiq sinovlari |
 
 **Qaysi fayl?** Windows: Intel yoki AMD kompyuter uchun x64, ARM protsessorli kompyuter uchun ARM64. Linux: ish stolingizda IBus yoki Fcitx5 qaysi biri ishlasa, o‘shani va `dpkg --print-architecture` ko‘rsatgan arxitekturani tanlang.
@@ -146,7 +146,8 @@ Faqat to‘rtta harf o‘zgaradi, qolganlari o‘z holicha qoladi.
 | O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
 | G'isht va cho‘l | Ğişt va çöl |
 | maʼno, Isʼhoq | maʼno, Isʼhoq (tutuq belgisi saqlanadi) |
-| https://example.org/shahar | o‘zgarishsiz qoladi (havola) |
+
+Havolalar o‘zgarmaydi: `https://example.org/shahar` shundayligicha qoladi.
 
 Teskari yo‘nalish ham bor:
 

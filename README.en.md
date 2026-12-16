@@ -146,7 +146,8 @@ Only four letters change. The rest stay as they are.
 | O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
 | G'isht va cho‘l | Ğişt va çöl |
 | maʼno, Isʼhoq | maʼno, Isʼhoq (the tutuq sign is kept) |
-| https://example.org/shahar | stays the same (link) |
+
+Links are not changed: `https://example.org/shahar` stays as it is.
 
 The reverse direction also works:
 
