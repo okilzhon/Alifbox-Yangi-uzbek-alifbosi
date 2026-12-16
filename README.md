@@ -52,6 +52,7 @@ Matn qurilmangizdan chiqmaydi.
 | <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **macOS** 13+<br><sub>Apple Silicon · 0.1.0</sub> | **[Klaviatura](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip)**<br>**[O‘girish oynasi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip)** | Avtomatik va bitta Mac’da qo‘lda |
 | <img src="https://cdn.simpleicons.org/linux/6e7781" width="16" height="16" alt=""> **Linux**<br><sub>Debian 13 · 0.1.0</sub> | IBus: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)**<br>Fcitx5: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb)** | Debian 13 konteynerda avtomatik |
 | <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **iOS** 16+<br><sub>Klaviatura kengaytmasi</sub> | Tayyor paket yo‘q.<br>[Xcode orqali yig‘ish](platforms/ios/README.md) | Faqat mantiq sinovlari |
+| **Shrift**<br><sub>Saytlar uchun · AlifboX Sans 1.0</sub> | **[WOFF2, TTF va CSS](fonts/alifbox-sans/README.md)** | Brauzerda ko‘rsatish: Chromium, WebKit, Firefox |
 
 **Qaysi fayl?** Windows: Intel yoki AMD kompyuter uchun x64, ARM protsessorli kompyuter uchun ARM64. Linux: ish stolingizda IBus yoki Fcitx5 qaysi biri ishlasa, o‘shani va `dpkg --print-architecture` ko‘rsatgan arxitekturani tanlang.
 
@@ -233,4 +234,4 @@ Rust yadrosi, WebAssembly va TypeScript SDK, har bir platformani yig‘ish va si
 
 ## Litsenziya
 
-[MIT](LICENSE). Kodni istalgan maqsadda ishlatish, o‘zgartirish va tarqatish mumkin. Litsenziya matni nusxalarda saqlanishi kerak. Uchinchi tomon kutubxonalari: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+[MIT](LICENSE). Kodni istalgan maqsadda ishlatish, o‘zgartirish va tarqatish mumkin. Litsenziya matni nusxalarda saqlanishi kerak. Uchinchi tomon kutubxonalari: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt). AlifboX Sans shrifti alohida litsenziyada: [SIL OFL 1.1](fonts/alifbox-sans/OFL.txt).

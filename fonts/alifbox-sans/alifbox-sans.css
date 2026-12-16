@@ -1,0 +1,15 @@
+/* AlifboX Sans: SIL Open Font License 1.1, based on Inter 4.1. One variable file covers weights 100-900. */
+@font-face {
+  font-family: "AlifboX Sans";
+  src: url("AlifboxSans-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "AlifboX Sans";
+  src: url("AlifboxSans-Variable-Italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}

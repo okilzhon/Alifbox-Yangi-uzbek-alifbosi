@@ -52,6 +52,7 @@ Your text does not leave your device.
 | <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **macOS** 13+<br><sub>Apple Silicon · 0.1.0</sub> | **[Keyboard](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip)**<br>**[Converter window](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip)** | Automatic, plus manual on one Mac |
 | <img src="https://cdn.simpleicons.org/linux/6e7781" width="16" height="16" alt=""> **Linux**<br><sub>Debian 13 · 0.1.0</sub> | IBus: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)**<br>Fcitx5: **[amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb)** · **[arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb)** | Automatic in a Debian 13 container |
 | <img src="https://cdn.simpleicons.org/apple/6e7781" width="16" height="16" alt=""> **iOS** 16+<br><sub>Keyboard extension</sub> | No ready package.<br>[Build with Xcode](platforms/ios/README.md) | Logic tests only |
+| **Font**<br><sub>For websites · AlifboX Sans 1.0</sub> | **[WOFF2, TTF and CSS](fonts/alifbox-sans/README.md)** (Uzbek guide) | Rendering: Chromium, WebKit, Firefox |
 
 **Which file?** Windows: x64 for Intel or AMD PCs, ARM64 for PCs with an ARM processor. Linux: pick IBus or Fcitx5, whichever your desktop uses, and the architecture that `dpkg --print-architecture` shows.
 
@@ -233,4 +234,4 @@ Rust core, WebAssembly and TypeScript SDK, and the build and test commands for e
 
 ## License
 
-[MIT](LICENSE). You may use, change and distribute the code for any purpose. The license text must be kept in all copies. Third-party libraries: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
+[MIT](LICENSE). You may use, change and distribute the code for any purpose. The license text must be kept in all copies. Third-party libraries: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt). The AlifboX Sans font has its own license: [SIL OFL 1.1](fonts/alifbox-sans/OFL.txt).
