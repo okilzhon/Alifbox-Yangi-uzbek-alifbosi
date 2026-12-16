@@ -1,66 +1,233 @@
-# AlifboX
+<p align="center"><b>O‘zbekcha</b> · <a href="README.en.md">English</a></p>
 
-O‘zbek yozuvini platformalararo o‘girish loyihasi. Rust yadrosi 0.1.0 ikkala lotin profili orasida matnni o‘giradi. Imlo misollari til mutaxassisi ko‘rigini kutmoqda.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.png">
+    <img src="docs/assets/banner-light.png" width="880" alt="AlifboX: O‘zbekiston → Özbekiston, choy, shahar → çoy, şahar, G‘isht → Ğişt">
+  </picture>
+</p>
 
-> **Sinov bosqichi.** Imlo qoidalarini til mutaxassisi hali tasdiqlamagan. Klaviaturalar haqiqiy qurilmalarda sinalmagan. Windows, macOS va Linux paketlarida ishonchli raqamli imzo yo‘q, Android APK loyiha kaliti bilan imzolangan. Muhim matnlarda natijani o‘zingiz tekshiring.
+<h3 align="center">Odatdagidek yozing, AlifboX yangi lotin harflariga o‘giradi.</h3>
 
-[Asosiy loyiha hujjati va arxitektura topshirig‘i](ALIFBOX_PROJECT.md)
+<p align="center">
+O‘zbek matnini 1995 yilgi lotin yozuvidan taklif etilgan 2026 yilgi lotin yozuviga va aksincha o‘giruvchi ochiq dastur.<br>
+Veb-konvertor brauzerda ishlaydi, klaviaturalar esa so‘zni yozish paytida o‘giradi.<br>
+Matn qurilmangizdan chiqmaydi.
+</p>
+
+<p align="center">
+  <a href="https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta"><img src="https://img.shields.io/github/v/release/okilzhon/Alifbox-Yangi-uzbek-alifbosi?include_prereleases&label=reliz&color=314ee7" alt="Reliz"></a>
+  <img src="https://img.shields.io/badge/holat-beta-f59e0b" alt="Holat: beta">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/okilzhon/Alifbox-Yangi-uzbek-alifbosi?label=litsenziya&color=19765a" alt="Litsenziya: MIT"></a>
+  <a href="https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/actions/workflows/corpus.yml"><img src="https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/actions/workflows/corpus.yml/badge.svg" alt="Imlo sinovlari"></a>
+</p>
+
+<p align="center">
+  <a href="https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/"><img src="https://img.shields.io/badge/Onlayn_sinab_ko%E2%80%98rish-314EE7?style=for-the-badge" alt="Onlayn sinab ko‘rish"></a>
+  &nbsp;
+  <a href="#yuklab-olish"><img src="https://img.shields.io/badge/Yuklab_olish-151F3A?style=for-the-badge" alt="Yuklab olish"></a>
+</p>
+
+<p align="center">
+  <a href="#qanday-ishlaydi">Qanday ishlaydi</a> ·
+  <a href="#misollar">Misollar</a> ·
+  <a href="#yuklab-olish">Yuklab olish</a> ·
+  <a href="#ornatish">O‘rnatish</a> ·
+  <a href="#maxfiylik">Maxfiylik</a> ·
+  <a href="#savol-javob">Savol-javob</a> ·
+  <a href="#yol-xaritasi">Yo‘l xaritasi</a> ·
+  <a href="DEVELOPERS.md">Dasturchilar uchun</a>
+</p>
+
+> [!WARNING]
+> **Sinov bosqichi (beta).** Imlo qoidalarini til mutaxassisi hali tasdiqlamagan. 2026 yozuvi bu yerda taklif sifatida ishlatiladi, AlifboX rasmiy manba emas. Klaviaturalar faqat emulyator, konteyner va bitta Mac’da sinalgan. Windows, macOS va Linux paketlarida ishonchli raqamli imzo yo‘q, shuning uchun tizim ogohlantirish ko‘rsatishi mumkin. Android APK loyiha kaliti bilan imzolangan. Muhim matnlarda natijani o‘zingiz tekshiring.
+
+## Qanday ishlaydi
+
+1. Odatdagi yozuvda yozasiz: `o‘`, `g‘`, `sh`, `ch`.
+2. Bo‘sh joy bosilganda AlifboX so‘zni yangi harflarga o‘giradi: `ö`, `ğ`, `ş`, `ç`. Veb-konvertor esa butun matnni yozish paytida o‘giradi.
+3. Havolalar, e-pochta manzillari, @ bilan boshlanadigan nomlar va aralash yozuvli so‘zlar o‘zgarmaydi. Shubhali joylar veb-konvertorda belgilanadi.
+
+<p align="center">
+  <img src="docs/assets/demo-web.gif" width="760" alt="Veb-konvertor: chapda 1995 yozuvidagi matn, o‘ngda yozish paytida paydo bo‘ladigan 2026 yozuvi">
+  <br><sub>Veb-konvertor. Chapda yozilgan matn o‘ngda darhol 2026 yozuvida chiqadi.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/assets/android-keyboard.png" width="280" alt="Android klaviaturasi: o‘zbekcha tezkor tugmalar va sinov maydonida çoy şahar o‘zbek matni">
+  <br><sub>Android klaviaturasi. Yuqori qatorda o‘zbekcha tezkor tugmalar bor.</sub>
+</p>
+
+## Misollar
+
+Faqat to‘rtta harf o‘zgaradi, qolganlari o‘z holicha qoladi.
+
+| 1995 | 2026 |
+|:---:|:---:|
+| Oʻ oʻ | Ö ö |
+| Gʻ gʻ | Ğ ğ |
+| Sh sh | Ş ş |
+| Ch ch | Ç ç |
+
+| Avval (1995) | Keyin (2026) |
+|---|---|
+| O‘zbekiston uchun zamonaviy dasturiy yechimlar yaratish. | Özbekiston uçun zamonaviy dasturiy yeçimlar yaratiş. |
+| G'isht va cho‘l | Ğişt va çöl |
+| maʼno, Isʼhoq | maʼno, Isʼhoq (tutuq belgisi saqlanadi) |
+| https://example.org/shahar | https://example.org/shahar (havola o‘zgarmaydi) |
+
+Teskari yo‘nalish ham bor:
+
+| Avval (2026) | Keyin (1995) |
+|---|---|
+| ÇOY, Şahar | CHOY, Shahar |
+| Özbekiston uçun | Oʻzbekiston uchun |
+
+Misollar [sinov to‘plamidan](tests/corpus/latin.jsonl) olingan va til mutaxassisi ko‘rigini kutmoqda. Barcha qoidalar: [docs/rules-uz-latn.md](docs/rules-uz-latn.md).
 
 ## Yuklab olish
 
-O‘rnatmasdan, brauzerda: [AlifboX veb-konvertori](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/). Matn qurilmangizda qoladi. Birinchi ochilgandan so‘ng internetsiz ham ishlaydi ([tafsilotlar](apps/web/README.md)).
+| Platforma | Nima | Versiya | Yuklab olish | Sinov holati |
+|---|---|---|---|---|
+| **Web** | Brauzerdagi konvertor, internetsiz ham ishlaydi | — | [Saytni ochish](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/) | Chromium, WebKit va Firefox’da avtomatik sinov |
+| **Android** 7.0+ | Tizim klaviaturasi | 0.2.2 | [APK](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Android.apk) | Emulyatorda avtomatik sinov. Telefonda sinalmagan |
+| **Windows** 10, 11 | Klaviatura (TSF) | 0.1.0 | [x64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-x64.zip) · [ARM64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-Windows-ARM64.zip) | Windows’da hali sinalmagan |
+| **macOS** 13+, Apple Silicon | Matn o‘girish oynasi va klaviatura | 0.1.0 | [Oyna](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboX-arm64.zip) · [Klaviatura](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/AlifboXInput-arm64.zip) | Avtomatik sinovlar va bitta Mac’da qo‘lda sinov |
+| **Linux** Debian 13 | IBus va Fcitx5 klaviaturasi | 0.1.0 | IBus: [amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_amd64.deb) · [arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/ibus-alifbox_0.1.0_arm64.deb)<br>Fcitx5: [amd64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_amd64.deb) · [arm64](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/download/v0.1.0-beta/fcitx5-alifbox_0.1.0_arm64.deb) | Debian 13 konteynerida avtomatik sinov |
+| **iOS** 16+ | Klaviatura kengaytmasi | — | Tayyor paket yo‘q. [Xcode orqali yig‘ish](platforms/ios/README.md) | Mantiq sinovlari o‘tgan, to‘liq sinov qilinmagan |
 
-Android, Windows, macOS va Linux uchun tayyor paketlar va o‘rnatish yo‘riqnomasi: [v0.1.0-beta relizi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta). Reliz raqami (`v0.1.0-beta`) butun loyihaga tegishli. Har bir paketning o‘z versiyasi bor: Android ilovasi 0.2.2, Linux paketlari va Rust yadrosi 0.1.0. Ular alohida yangilanadi.
+Barcha fayllar va SHA-256 nazorat yig‘indilari: [v0.1.0-beta relizi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta). Reliz raqami (`v0.1.0-beta`) butun loyihaga tegishli. Har bir paketning o‘z versiyasi bor: Android ilovasi 0.2.2, Linux paketlari va Rust yadrosi 0.1.0. Ular alohida yangilanadi.
 
-## Rust yadrosi
+## O‘rnatish
 
-[Qoidalar](docs/rules-uz-latn.md) · [Sinovlar](tests/README.md) · [API](core/src/lib.rs)
+<details>
+<summary><b>Web</b></summary>
 
-~~~rust
-use alifbox_core::{convert, Profile::*};
+[Saytni](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/) oching va matnni chap maydonga yozing yoki joylang. Birinchi ochilgandan so‘ng sayt internetsiz ham ishlaydi ([tafsilotlar](apps/web/README.md)).
+</details>
 
-let result = convert("O‘zbekiston uchun", Latin1995, Latin2026, &[]).unwrap();
-assert_eq!(result.text, "Özbekiston uçun");
-~~~
+<details>
+<summary><b>Android</b></summary>
 
-Himoya va ogohlantirish oraliqlari UTF-8 baytlarida beriladi. UTF-16 uchun indices::from_utf16 va indices::to_utf16 ishlatiladi. URL, @nom va e-pochta himoyasi oddiy matndagi shakllarni taniydi. Murakkab manzillar va chet tilidagi so‘zlarni aniq himoyalash uchun oraliqlarni bevosita bering.
+1. `AlifboX-Android.apk` ni telefonda yuklab oling va oching. Telefon noma’lum manbadan o‘rnatishga ruxsat so‘raydi: faqat shu fayl uchun ruxsat bering.
+2. AlifboX ilovasini oching va **Klaviaturani yoqish** tugmasini bosing. Android har qanday klaviatura kiritilgan matnni ko‘ra olishi haqida ogohlantiradi: AlifboX internet ruxsatini so‘ramaydi.
+3. Ilovaga qayting va **AlifboX’ni tanlash** tugmasini bosing.
+4. Sinov maydonida `choy` yozib, bo‘sh joy bosing. `çoy` chiqishi kerak.
+</details>
 
-Yangi muhitda Rustup, Node.js 22+ va npm talab qilinadi. Avval `npm ci --prefix tests --ignore-scripts`, so‘ng loyiha ildizida `sh tests/check-core.sh` ishlating. Skript barcha faol misollarni qat’iy tekshiradi. Oddiy CI da proposed misollar tafovuti hisobotga chiqadi, confirmed misollar tafovuti tekshiruvni to‘xtatadi.
+<details>
+<summary><b>Windows</b></summary>
 
-## WebAssembly va TypeScript SDK
+1. Windows sozlamalarida **Uzbek (Latin)** tilini qo‘shing.
+2. ZIP’ni alohida papkaga oching. Oddiy PowerShell’da shu papkadan `.\Check.exe` ni ishga tushiring: `AlifboX COM smoke test OK` chiqishi kerak.
+3. Administrator sifatida PowerShell oching, papkaga o‘ting va `.\Setup.ps1 Install` ni bajaring.
+4. Uzbek (Latin) klaviaturalari ro‘yxatiga AlifboX’ni qo‘shing va **Win + Space** bilan tanlang.
 
-[SDK qo‘llanmasi](packages/sdk/README.md) · [TypeScript](packages/sdk/src/index.ts) · [WASM adapteri](packages/wasm/src/lib.rs)
+Paket imzosiz: SmartScreen yoki PowerShell bajarish siyosati to‘xtatishi mumkin. Batafsil: [Windows yo‘riqnomasi](platforms/windows/README.md).
+</details>
 
-Lokal paketni qurish uchun `npm --prefix packages/sdk run build`, Rust bilan qiyoslash uchun `npm --prefix packages/sdk test`, brauzerda ko‘rish uchun `npm --prefix packages/sdk run demo` buyrug‘ini ishlating.
+<details>
+<summary><b>macOS</b></summary>
 
-## Web ilova
+Ilovalar Apple notarizatsiyasidan o‘tmagan, shuning uchun birinchi ochishda macOS ularni to‘xtatadi.
 
-[Konvertor va oflayn ishlash bo‘yicha yo‘riqnoma](apps/web/README.md). Tayyor SDK bilan ishga tushirish uchun `npm --prefix apps/web run build` va `npm --prefix apps/web start`.
+- **Matn o‘girish oynasi.** ZIP’ni oching va `AlifboX.app` ni Applications papkasiga ko‘chiring. Ochishga urinib ko‘ring, so‘ng System Settings → Privacy & Security bo‘limida **Open Anyway** tugmasini bosing.
+- **Klaviatura.** ZIP’ni oching, Finder’da Go → Go to Folder orqali `~/Library/Input Methods` papkasini oching va `AlifboXInput.app` ni shu yerga ko‘chiring. Hisobdan chiqib, qayta kiring. So‘ng System Settings → Keyboard → Text Input → Edit → **+** orqali AlifboX’ni qo‘shing.
 
-## macOS ilovasi
+Batafsil: [klaviatura yo‘riqnomasi](platforms/macos/InputMethod/README.md).
+</details>
 
-[AlifboX Desktop — foydalanish va sinovlar](platforms/macos/README.md). Swift/AppKit muharriri Rust yadrosini statik kutubxona orqali ishlatadi. Mac’da yig‘ish uchun `bash platforms/macos/build.sh test`.
+<details>
+<summary><b>Linux (Debian 13)</b></summary>
 
-## macOS klaviaturasi
+`dpkg --print-architecture` bilan arxitekturani bilib oling. Ish stolingizda IBus ishlasa `ibus-alifbox`, Fcitx5 ishlasa `fcitx5-alifbox` ni o‘rnating:
 
-[PR 6 · AlifboX Input Method](platforms/macos/InputMethod/README.md) — macOS matn maydonlarida so‘z tugashi bilan avtomatik konvertatsiya. PR 5 muharriridan mustaqil ishlaydi.
+```sh
+sudo apt install ./ibus-alifbox_0.1.0_amd64.deb
+```
 
-## Windows klaviaturasi
+So‘ng kiritish usuli menyusidan AlifboX’ni tanlang. Ubuntu va boshqa distributivlarda paket o‘rnatilmasligi mumkin: u holda [manba kodidan yig‘ing](platforms/linux/README.md).
+</details>
 
-[PR 7 · Windows 10 va 11 uchun AlifboX](platforms/windows/README.md) — x64 va ARM64 uchun TSF xizmati. Mos matn maydonlarida bo‘sh joy bosilganda oxirgi so‘zni Latin1995 yozuvidan Latin2026 yozuviga o‘giradi. Windows qurilmasida tekshirish talab etiladi.
+<details>
+<summary><b>iOS</b></summary>
 
-## Linux klaviaturasi
+Tayyor paket hali yo‘q. Xcode’da o‘zingiz yig‘ib o‘rnatishingiz mumkin: [iOS yo‘riqnomasi](platforms/ios/README.md).
+</details>
 
-[PR 8 · IBus va Fcitx5 uchun AlifboX](platforms/linux/README.md). Faol matn maydonida so‘z vaqtincha ko‘rsatiladi. Space uni Latin2026 yozuvida, Escape esa asl shaklida kiritadi.
+## Maxfiylik
 
-## Android klaviaturasi
+- Matn qurilmangizning o‘zida o‘giriladi. AlifboX matnni hech qayerga yubormaydi va konvertatsiya uchun server ishlatmaydi.
+- Android klaviaturasi internet ruxsatini so‘ramaydi. iOS kengaytmasi «To‘liq ruxsat»ni so‘ramaydi.
+- macOS klaviaturasi parol maydonlarida, terminal va parol menejerlarida o‘girmaydi.
+- Veb-konvertor sahifasi GitHub Pages’dan yuklanadi. Yozilgan matn sahifadan tashqariga chiqmaydi.
 
-[PR 9 · AlifboX Android IME](platforms/android/README.md) — tizim klaviaturasi, Rust va JNI, o‘zbekcha tezkor tugmalar va oflayn sinov maydoni. Android 7.0 yoki undan yangi versiya uchun mo‘ljallangan.
+## Savol-javob
 
-## iOS klaviaturasi
+<details>
+<summary><b>2026 yozuvi rasmiy tasdiqlanganmi?</b></summary>
 
-[PR 10 · AlifboX iOS](platforms/ios/README.md) — iPhone va iPad uchun tizim klaviaturasi, sozlash ilovasi va Swift orqali ulangan Rust yadrosi. Kengaytma to‘liq ruxsat so‘ramaydi.
+AlifboX rasmiy manba emas va davlat loyihasi emas. 2026 profilidagi harflar [qoidalar hujjatida](docs/rules-uz-latn.md) ko‘rsatilgan manbaga tayanadi, lekin imlo qoidalarini til mutaxassisi hali tasdiqlamagan. Rasmiy hujjatlar uchun rasmiy manbalarga tayaning.
+</details>
+
+<details>
+<summary><b>Matnim internetga yuboriladimi?</b></summary>
+
+Yo‘q. Konvertatsiya qurilmaning o‘zida bajariladi. Batafsil: [Maxfiylik](#maxfiylik).
+</details>
+
+<details>
+<summary><b>Nega Windows yoki macOS ogohlantirish ko‘rsatadi?</b></summary>
+
+Bu paketlarda ishonchli raqamli imzo yo‘q, macOS ilovalari esa Apple notarizatsiyasidan o‘tmagan. Yuklab olingan faylni reliz sahifasidagi `SHA256SUMS.txt` bilan solishtirib tekshirishingiz mumkin.
+</details>
+
+<details>
+<summary><b>2026 yozuvidan 1995 yozuviga qaytarish mumkinmi?</b></summary>
+
+Ha, veb-konvertorda yo‘nalishni almashtirish tugmasi bor. Klaviaturalar yozish paytida 1995 → 2026 yo‘nalishida o‘giradi.
+</details>
+
+<details>
+<summary><b>Kirill yozuvi ham bormi?</b></summary>
+
+Hozircha yo‘q. AlifboX faqat ikki lotin yozuvi orasida o‘giradi. Kirill ↔ lotin keyingi bosqichlar rejasida.
+</details>
+
+<details>
+<summary><b>Noto‘g‘ri o‘girishni ko‘rsam nima qilay?</b></summary>
+
+[Issues](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/issues) bo‘limida xabar qoldiring: asl matn, kutilgan natija va platformani yozing.
+</details>
+
+## Yo‘l xaritasi
+
+- [x] Rust yadrosi, veb-konvertor va Android, Windows, macOS, Linux klaviaturalari (beta)
+- [ ] Imlo misollarini til mutaxassisi bilan tasdiqlash
+- [ ] Windows kompyuteri, iPhone va Android telefonlarda sinov
+- [ ] iOS uchun tayyor paket
+- [ ] Windows va macOS paketlarini ishonchli imzo bilan chiqarish
+- [ ] Keyingi bosqichlar: kirill ↔ lotin, imlo tekshirish, shaxsiy lug‘at, TXT/MD/DOCX fayllar ([loyiha hujjati](ALIFBOX_PROJECT.md))
+
+## Hissa qo‘shish
+
+- Xato yoki noto‘g‘ri o‘girishni [Issues](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/issues) orqali yuboring.
+- Imlo misollari [tests/corpus/latin.jsonl](tests/corpus/latin.jsonl) faylida. Yangi misol qo‘shishdan oldin [sinovlar yo‘riqnomasini](tests/README.md) o‘qing.
+- Kodni o‘zgartirsangiz, [dasturchilar hujjatidagi](DEVELOPERS.md) sinovlarni ishga tushiring.
+
+## Dasturchilar uchun
+
+Rust yadrosi, WebAssembly va TypeScript SDK, har bir platformani yig‘ish va sinash buyruqlari: [DEVELOPERS.md](DEVELOPERS.md).
+
+| Papka | Ichida |
+|---|---|
+| [`core/`](core) | Rust yadrosi: qoidalar va konvertatsiya |
+| [`packages/`](packages) | WebAssembly adapteri va TypeScript SDK |
+| [`apps/web/`](apps/web) | Veb-konvertor |
+| [`platforms/`](platforms) | Android, iOS, macOS, Windows va Linux klaviaturalari |
+| [`tests/`](tests) | Imlo misollari va sinov skriptlari |
+| [`docs/`](docs) | Qoidalar hujjati |
 
 ## Litsenziya
 
-[MIT](LICENSE). Kodni istalgan maqsadda ishlatish, o‘zgartirish va tarqatish mumkin. Litsenziya matni nusxalarda saqlanishi kerak.
+[MIT](LICENSE). Kodni istalgan maqsadda ishlatish, o‘zgartirish va tarqatish mumkin. Litsenziya matni nusxalarda saqlanishi kerak. Uchinchi tomon kutubxonalari: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
