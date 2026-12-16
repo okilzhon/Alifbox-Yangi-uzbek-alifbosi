@@ -4,7 +4,7 @@ IBus va Fcitx5 uchun ikkita mustaqil modul bitta Rust yadrosidan foydalanadi. Is
 
 ## Debian uchun paket
 
-`dpkg --print-architecture` bilan arxitekturani tekshiring. Tayyor `arm64` paketlar Debian 13 ARM64 uchun. Intel va AMD kompyuterlarida manbadan yig‘ing. Yuklab olingan paket joylashgan papkada mos qatorni bajaring.
+`dpkg --print-architecture` bilan arxitekturani tekshiring. GitHub relizida Debian 13 uchun `amd64` (Intel va AMD) hamda `arm64` paketlar bor. Boshqa tizimlarda manbadan yig‘ing. Yuklab olingan paket joylashgan papkada mos qatorni bajaring.
 
 ~~~sh
 sudo apt install ./ibus-alifbox_0.1.0_arm64.deb
@@ -59,6 +59,8 @@ docker build -t alifbox-linux-test - < platforms/linux/Dockerfile
 docker run --rm --network none \
   -v "$PWD/platforms/linux:/src:ro" \
   -v "$PWD/target/release/libalifbox_linux.a:/libalifbox_linux.a:ro" \
+  -v "$PWD/LICENSE:/LICENSE:ro" \
+  -v "$PWD/THIRD_PARTY_LICENSES.txt:/THIRD_PARTY_LICENSES.txt:ro" \
   alifbox-linux-test sh /src/tests/container.sh
 ~~~
 

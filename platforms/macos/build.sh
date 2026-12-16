@@ -15,6 +15,7 @@ flags=(-swift-version 5 -target "$(uname -m)-apple-macosx13.0" -import-objc-head
 swiftc -O "${flags[@]}" -o "$app/Contents/MacOS/AlifboX"
 swift "$mac/Icon.swift" "$app/Contents/Resources/AlifboX.icns"
 cp "$mac/Info.plist" "$app/Contents/"
+cp LICENSE THIRD_PARTY_LICENSES.txt "$app/Contents/Resources/"
 # Finder may attach display metadata to newly built bundles in synced folders.
 if xattr -p com.apple.FinderInfo "$app" >/dev/null 2>&1; then xattr -d com.apple.FinderInfo "$app"; fi
 codesign --force --sign - --entitlements "$mac/Sandbox.plist" "$app"

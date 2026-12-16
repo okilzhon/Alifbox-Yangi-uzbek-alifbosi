@@ -35,6 +35,8 @@ for arch, cpu, machine in (("x64", "AMD64", 0x8664), ("ARM64", "ARM64", 0xAA64))
     digest = hashlib.sha256(files["AlifboX.dll"]).hexdigest()
     files["Setup.ps1"] = setup.replace("@DLL_SHA256@", digest).replace("@CPU@", cpu).replace("\n", "\r\n").encode()
     files["README.md"] = (root / "README.md").read_bytes()
+    files["LICENSE.txt"] = (root.parent.parent / "LICENSE").read_bytes()
+    files["THIRD_PARTY_LICENSES.txt"] = (root.parent.parent / "THIRD_PARTY_LICENSES.txt").read_bytes()
     files["SHA256SUMS.txt"] = "".join(
         f"{hashlib.sha256(blob).hexdigest()}  {name}\r\n" for name, blob in files.items()
     ).encode()

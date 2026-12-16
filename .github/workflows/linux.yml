@@ -19,7 +19,16 @@ jobs:
       - name: Run isolated IBus and Fcitx5 sessions on Debian
         run: |
           docker build -t alifbox-linux-test - < platforms/linux/Dockerfile
+          mkdir -p linux-debs
           docker run --rm --network none \
             -v "$PWD/platforms/linux:/src:ro" \
+            -v "$PWD/linux-debs:/out" \
             -v "$PWD/target/release/libalifbox_linux.a:/libalifbox_linux.a:ro" \
-            alifbox-linux-test sh /src/tests/container.sh
+            -v "$PWD/LICENSE:/LICENSE:ro" \
+            -v "$PWD/THIRD_PARTY_LICENSES.txt:/THIRD_PARTY_LICENSES.txt:ro" \
+            alifbox-linux-test sh -c 'sh /src/tests/container.sh && cp /tmp/ibus/*.deb /tmp/fcitx5/*.deb /out/'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-debs-amd64
+          path: linux-debs/*.deb
+          if-no-files-found: error

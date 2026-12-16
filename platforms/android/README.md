@@ -1,10 +1,10 @@
 # AlifboX Android • PR 9
 
-Android 7.0+ uchun tizim klaviaturasi. Universal sinov APK’siga ARM64, ARMv7, x86-64 va x86 kutubxonalari kiritiladi. Paket nomi `uz.alifbox.ime`. Lokal debug kaliti bilan imzolangan, Play Store tarqatmasi emas.
+Android 7.0+ uchun tizim klaviaturasi. Universal sinov APK’siga ARM64, ARMv7, x86-64 va x86 kutubxonalari kiritiladi. Paket nomi `uz.alifbox.ime`. GitHub reliz APK’si loyiha egasining reliz kaliti bilan imzolanadi, mahalliy yig‘ilgani esa debug kaliti bilan. Play Store tarqatmasi emas.
 
 ## Ishga tushirish
 
-1. `dist/AlifboX-Android-debug.apk` faylini sinov telefoniga o‘rnating va AlifboX’ni oching.
+1. GitHub relizidagi `AlifboX-Android.apk` (yoki o‘zingiz yig‘gan `dist/AlifboX-Android-debug.apk`) faylini sinov telefoniga o‘rnating va AlifboX’ni oching.
 2. **Klaviaturani yoqish** tugmasini bosing. Android sozlamalarida AlifboX’ni yoqing. Tizim klaviaturasi kiritilayotgan matnga kirish imkoniga ega bo‘ladi. Faqat ishonchli paketni o‘rnating.
 3. Ilovaga qayting va **AlifboX’ni tanlash** tugmasi orqali faol klaviaturani almashtiring.
 4. Sinov maydonida `choy` yozib, **AlifboX** yozuvli bo‘sh joy tugmasini bosing. Natija `çoy` va bitta bo‘sh joy bo‘lishi kerak.
@@ -29,7 +29,7 @@ cargo test --locked -p alifbox-android
 bash platforms/android/build.sh
 ~~~
 
-Yig‘ish skripti `target/android/debug.p12` mahalliy sinov kalitini yaratadi, APK imzosini tekshiradi va INTERNET ruxsatini topsa xato bilan tugaydi. Sinov kaliti maxfiy tarqatma kaliti sifatida ishlatilmasin.
+Yig‘ish skripti `target/android/debug.p12` mahalliy sinov kalitini yaratadi, APK imzosini tekshiradi va INTERNET ruxsatini topsa xato bilan tugaydi. Sinov kaliti maxfiy tarqatma kaliti sifatida ishlatilmasin. Reliz uchun `ANDROID_RELEASE_KEYSTORE` reliz kaliti faylini ko‘rsatadi: skript `dist/AlifboX-Android.apk` ni yaratadi, `apksigner` esa parolni terminalda so‘raydi. Kalit fayli va parol repoga qo‘yilmaydi. Ular yo‘qolsa, ilova yangilanishini chiqarib bo‘lmaydi.
 
 ## Alohida ilovada sinash
 

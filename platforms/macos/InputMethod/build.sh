@@ -18,6 +18,7 @@ swiftc -O "${flags[@]}" "$im/main.swift" -o "$app/Contents/MacOS/AlifboXInput"
 swiftc "$im/SourceTool.swift" -o target/ime/source
 swift "$mac/Icon.swift" "$app/Contents/Resources/AlifboX.icns"
 cp "$im/Info.plist" "$app/Contents/"
+cp LICENSE THIRD_PARTY_LICENSES.txt "$app/Contents/Resources/"
 plutil -lint "$app/Contents/Info.plist"
 codesign --force --sign - --entitlements "$im/Entitlements.plist" "$app"
 codesign --verify --strict "$app"
