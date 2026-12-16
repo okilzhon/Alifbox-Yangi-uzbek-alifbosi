@@ -97,7 +97,7 @@ def fcitx():
 
 
 def exercise(key):
-    for original, target in [("choy", "çoy "), ("shax\bhar", "şahar "),
+    for original, target in [("choy", "çoy "), ("c\bchoy", "çoy "), ("shax\bhar", "şahar "),
                              ("@shahar", "@shahar "), ("sh123", "sh123 "), ("G'isht", "Ğişt ")]:
         for char in original + " ":
             assert key(0xff08 if char == "\b" else ord(char)), (original, char)

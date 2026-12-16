@@ -14,6 +14,8 @@ int main() {
     b.key(Action::Text, "Ö");
     CHECK(b.key(Action::Backspace).handled && b.word.empty());
     CHECK(!b.key(Action::Backspace).handled);
+    b.key(Action::Text, "choy");
+    CHECK(b.key(Action::Space).commit == "çoy ");
     a.key(Action::Text, "ch");
     auto literal = a.key(Action::Flush);
     CHECK(literal.commit == "ch" && !literal.handled);
