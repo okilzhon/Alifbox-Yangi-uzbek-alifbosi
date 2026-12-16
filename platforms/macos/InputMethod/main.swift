@@ -69,7 +69,12 @@ final class Controller: IMKInputController {
             return true
         case .finish(let value,let pass):
             expectedMark=nil
-            client.insertText(value,replacementRange:automatic)
+            // Chromium keeps its marked range after an empty insert; an empty mark ends the composition everywhere.
+            if value.isEmpty {
+                client.setMarkedText("",selectionRange:NSRange(location:0,length:0),replacementRange:automatic)
+            } else {
+                client.insertText(value,replacementRange:automatic)
+            }
             return !pass
         }
     }

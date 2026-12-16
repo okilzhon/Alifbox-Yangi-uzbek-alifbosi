@@ -50,7 +50,7 @@ func test()->Bool {
     print("context",field.inputContext?.selectedKeyboardInputSource ?? "-")
     print("source",sourceID())
     guard sourceID()==id else{return false}
-    let letters:[Character:UInt16]=["s":1,"h":4,"a":0,"r":15," ":49,"o":31,"'":39,"z":6,"c":8,"y":16]
+    let letters:[Character:UInt16]=["s":1,"h":4,"a":0,"r":15," ":49,"o":31,"'":39,"z":6,"c":8,"y":16,"⌫":51]
     // In-process test only. Events are never posted to the global event stream.
     func type(_ text:String, into view:NSView) -> Bool {
         for c in text {
@@ -64,7 +64,7 @@ func test()->Bool {
         wait(0.35)
         return true
     }
-    guard type("shahar o'z choy ",into:field),field.string=="şahar öz çoy " else {print("AppKit failed"); return false}
+    guard type("c⌫shahar o'z choy ",into:field),field.string=="şahar öz çoy " else {print("AppKit failed"); return false}
     print("PASS AppKit: şahar öz çoy")
     let web=WKWebView(frame:field.frame)
     window.contentView!.addSubview(web)
@@ -73,7 +73,7 @@ func test()->Bool {
     window.makeFirstResponder(web)
     web.evaluateJavaScript("document.getElementById('test').focus()")
     wait(0.4)
-    guard type("choy ",into:web) else {print("No WebKit focus");return false}
+    guard type("c⌫choy ",into:web) else {print("No WebKit focus");return false}
     var value:String?
     web.evaluateJavaScript("document.getElementById('test').value") {result,_ in value=result as? String}
     wait(0.4)
