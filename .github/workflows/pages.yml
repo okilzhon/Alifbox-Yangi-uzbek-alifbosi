@@ -1,0 +1,48 @@
+name: Pages
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install corpus reader used by the site test
+        working-directory: tests
+        run: npm ci --ignore-scripts
+      - name: Build SDK
+        working-directory: packages/sdk
+        run: |
+          cargo install wasm-bindgen-cli --version 0.2.105 --locked
+          npm ci --ignore-scripts
+          npx playwright install --with-deps --only-shell chromium
+          npm run build
+      - name: Build site and test it as Pages serves it
+        working-directory: apps/web
+        env:
+          PAGES_BASE: /${{ github.event.repository.name }}/
+          BROWSERS: chromium
+        run: |
+          npm run build
+          npm test
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: apps/web/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

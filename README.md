@@ -8,6 +8,8 @@ O‘zbek yozuvini platformalararo o‘girish loyihasi. Rust yadrosi 0.1.0 ikkala
 
 ## Yuklab olish
 
+O‘rnatmasdan, brauzerda: [AlifboX veb-konvertori](https://okilzhon.github.io/Alifbox-Yangi-uzbek-alifbosi/). Matn qurilmangizda qoladi. Birinchi ochilgandan so‘ng internetsiz ham ishlaydi ([tafsilotlar](apps/web/README.md)).
+
 Android, Windows, macOS va Linux uchun tayyor paketlar va o‘rnatish yo‘riqnomasi: [v0.1.0-beta relizi](https://github.com/okilzhon/Alifbox-Yangi-uzbek-alifbosi/releases/tag/v0.1.0-beta). Reliz raqami (`v0.1.0-beta`) butun loyihaga tegishli. Har bir paketning o‘z versiyasi bor: Android ilovasi 0.2.2, Linux paketlari va Rust yadrosi 0.1.0. Ular alohida yangilanadi.
 
 ## Rust yadrosi
