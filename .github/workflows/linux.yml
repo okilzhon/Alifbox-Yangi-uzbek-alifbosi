@@ -1,0 +1,25 @@
+name: Linux keyboard
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'platforms/linux/**'
+      - 'core/**'
+      - 'Cargo.*'
+      - '.github/workflows/linux.yml'
+permissions:
+  contents: read
+jobs:
+  debian:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --locked -p alifbox-linux
+      - run: cargo build --locked --release -p alifbox-linux
+      - name: Run isolated IBus and Fcitx5 sessions on Debian
+        run: |
+          docker build -t alifbox-linux-test - < platforms/linux/Dockerfile
+          docker run --rm --network none \
+            -v "$PWD/platforms/linux:/src:ro" \
+            -v "$PWD/target/release/libalifbox_linux.a:/libalifbox_linux.a:ro" \
+            alifbox-linux-test sh /src/tests/container.sh

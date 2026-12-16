@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="uz-Latn" translate="no">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AlifboX · SDK sinovi</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/demo/page.css">
+<main>
+  <strong>AlifboX / SDK sinovi</strong>
+  <h1>Lotin yozuvi konvertori</h1>
+  <label>Yo‘nalish
+    <select id="direction">
+      <option value="forward">Avvalgi → Yangi</option>
+      <option value="reverse">Yangi → Avvalgi</option>
+    </select>
+  </label>
+  <label>Matn<textarea id="input" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off">O‘zbekiston uchun</textarea></label>
+  <label>Natija<textarea readonly id="result" spellcheck="false"></textarea></label>
+  <p id="status" role="status">Yuklanmoqda…</p>
+  <small>Matn qurilmangizda o‘giriladi. Xorijiy so‘zlar ham o‘zgarishi mumkin.</small>
+</main>
+<script type="module" src="/demo/page.js"></script>
+</html>

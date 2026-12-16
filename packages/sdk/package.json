@@ -1,0 +1,26 @@
+{
+  "name": "alifbox",
+  "license": "MIT",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "sh build.sh",
+    "test": "sh test.sh",
+    "demo": "node demo/server.mjs"
+  },
+  "devDependencies": {
+    "@mdn/browser-compat-data": "8.1.13",
+    "playwright": "1.66.0",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}

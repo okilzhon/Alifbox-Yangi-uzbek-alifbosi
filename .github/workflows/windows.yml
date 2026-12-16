@@ -1,0 +1,59 @@
+name: Windows keyboard
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'platforms/windows/**'
+      - 'core/**'
+      - 'Cargo.*'
+      - '.github/workflows/windows.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare Rust and LLVM-MinGW
+        run: |
+          rustup target add x86_64-pc-windows-gnullvm aarch64-pc-windows-gnullvm
+          mkdir -p target/mingw
+          curl -fsSL --retry 3 https://github.com/mstorsjo/llvm-mingw/releases/download/20261202/llvm-mingw-20261202-ucrt-macos-universal.tar.xz -o target/toolchain.tar.xz
+          echo "cbf33e0d169989c45f250c01e22f6db85471def1c53474a9b408419de2f2e4fa  target/toolchain.tar.xz" | shasum -a 256 -c -
+          tar -xf target/toolchain.tar.xz -C target/mingw --strip-components=1
+      - run: bash platforms/windows/cross-build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keyboards
+          path: platforms/windows/dist/*.zip
+          if-no-files-found: error
+          retention-days: 3
+  smoke:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: windows-2025
+            arch: x64
+          - runner: windows-11-arm
+            arch: ARM64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: keyboards
+      - name: Test native COM loading and registration
+        shell: pwsh
+        run: |
+          Expand-Archive AlifboX-Windows-${{ matrix.arch }}.zip package
+          Set-Location package
+          .\Check.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Local factory failed' }
+          .\Setup.ps1 Install
+          try {
+            .\Check.exe --registered
+            if ($LASTEXITCODE -ne 0) { throw 'Registered COM activation failed' }
+          } finally {
+            .\Setup.ps1 Uninstall
+          }

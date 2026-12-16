@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "source",
+    "status",
+    "from",
+    "to",
+    "input",
+    "expected",
+    "warnings"
+  ],
+  "definitions": {
+    "range": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "source": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "proposed",
+        "rejected"
+      ]
+    },
+    "reason": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "from": {
+      "enum": [
+        "uz-Latn-1995",
+        "uz-Latn-2026"
+      ]
+    },
+    "to": {
+      "enum": [
+        "uz-Latn-1995",
+        "uz-Latn-2026"
+      ]
+    },
+    "input": {
+      "type": "string"
+    },
+    "expected": {
+      "type": "string"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "MIXED_SCRIPT",
+          "CODE_LIKE",
+          "HIDDEN_CHAR",
+          "EXTRA_MARK",
+          "LOOKALIKE_LETTER",
+          "TUTUQ_AFTER_OG",
+          "APOSTROPHE_AMBIGUOUS",
+          "MIXED_CASE",
+          "CASE_AMBIGUOUS",
+          "ROUNDTRIP_MISMATCH"
+        ]
+      }
+    },
+    "markers": {
+      "type": "boolean"
+    },
+    "protectedRanges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/range"
+      }
+    },
+    "ranges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sourceRange",
+          "outputRange"
+        ],
+        "properties": {
+          "sourceRange": {
+            "$ref": "#/definitions/range"
+          },
+          "outputRange": {
+            "$ref": "#/definitions/range"
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "status": {
+        "const": "rejected"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "reason"
+    ],
+    "properties": {
+      "reason": true
+    }
+  }
+}

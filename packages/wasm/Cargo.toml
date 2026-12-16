@@ -1,0 +1,13 @@
+[package]
+name = "alifbox-wasm"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+alifbox-core = { path = "../../core" }
+wasm-bindgen = "=0.2.105"

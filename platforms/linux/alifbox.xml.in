@@ -1,0 +1,19 @@
+<component>
+  <name>org.freedesktop.IBus.AlifboX</name>
+  <description>AlifboX Uzbek Latin</description>
+  <exec>@CMAKE_INSTALL_FULL_LIBEXECDIR@/ibus-engine-alifbox</exec>
+  <version>0.1.0</version>
+  <author>AlifboX</author>
+  <engines>
+    <engine>
+      <name>alifbox</name>
+      <longname>AlifboX</longname>
+      <description>Uzbek Latin 1995 to 2026</description>
+      <language>uz</language>
+      <layout>us</layout>
+      <symbol>Ö</symbol>
+      <icon>input-keyboard</icon>
+      <rank>0</rank>
+    </engine>
+  </engines>
+</component>

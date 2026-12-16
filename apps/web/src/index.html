@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uz-Latn" translate="no">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fc">
+<meta name="description" content="O‘zbek lotin yozuvlari orasida matnni qurilmangizda ikki tomonga o‘giring. Birinchi yuklashdan so‘ng oflayn ishlaydi.">
+<title>AlifboX — Matn konvertori</title>
+<link rel="icon" href="./icon.svg">
+<link rel="manifest" href="./app.webmanifest">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+<symbol id="exchange" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></symbol>
+<symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5zM8.5 12l2.5 2.5 5-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m8 4-5 5 5 5M3 9h11a6 6 0 0 1 0 12h-3"/></symbol>
+
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18l-6-6m6 6-6 6"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="./icon.svg" width="36" height="36" alt="">Alifbo<span>X</span></a>
+<nav><a href="#top" aria-current="page">Konvertor</a><button data-open="alphabet">Alifbo jadvali</button><button data-open="about">Loyiha haqida</button></nav>
+<div class="tools"><span id="offline" role="status">Yuklanmoqda</span><button id="theme" aria-label="Tungi rejim" title="Tungi rejim"><svg><use href="#moon"/></svg></button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><h1>Matn konvertori<span>.</span></h1><p>O‘zbek tilidagi matnni avvalgi va yangi lotin yozuvlari orasida o‘giring.</p></div>
+<img src="./letters.svg" alt="" width="350" height="156">
+</section>
+<section class="editor" aria-label="Konvertor">
+<div class="pane">
+<div class="caption"><label for="input" id="from">Avvalgi lotin</label><span id="fromYear">1995</span>
+<button id="swap" aria-label="Yo‘nalishni almashtirish" title="Yo‘nalishni almashtirish"><svg><use href="#exchange"/></svg></button>
+</div>
+<textarea id="input" placeholder="Matn kiriting yoki shu yerga joylang…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+<div class="actions"><span id="count"></span><button id="restore" hidden><svg><use href="#back"/></svg>Tiklash</button><button id="sample" hidden>Namuna</button><button id="clear" title="Tozalash" aria-label="Tozalash"><svg><use href="#trash"/></svg></button></div>
+</div>
+<div class="pane destination">
+<div class="caption"><span id="to">Yangi lotin</span><span id="toYear">2026</span></div>
+<div id="output" role="textbox" aria-multiline="true" aria-readonly="true" aria-labelledby="to" tabindex="0" spellcheck="false"></div>
+<div class="actions"><span id="outCount"></span><button id="save" aria-label="TXT faylni yuklab olish" title="TXT faylni yuklab olish" disabled><svg><use href="#download"/></svg></button><button class="primary" id="copyBtn" disabled><svg><use href="#copy"/></svg><span>Nusxalash</span></button></div>
+</div>
+</section>
+<div class="notes"><span><svg><use href="#shield"/></svg>Matn qurilmangizda qoladi</span><span id="status" role="status"></span><span id="said" class="sr" aria-live="polite"></span><button id="retry" hidden>Qayta urinish</button></div>
+<section id="warnings" hidden aria-label="Tekshirish kerak bo‘lgan joylar"><strong id="warningTitle"></strong><div id="list"></div></section>
+<section class="pairs"><div class="row"><h2>Harf o‘zgarishlari</h2><button data-open="alphabet">Jadvalni ko‘rish <svg><use href="#arrow"/></svg></button></div><div id="letters"></div></section>
+<footer><span>AlifboX · Ochiq kodli loyiha</span><button data-open="privacy">Maxfiylik</button><button data-open="about">Loyiha haqida</button></footer>
+</main>
+<dialog id="info" aria-labelledby="title"><div class="row"><h2 id="title"></h2><button id="closeBtn" aria-label="Yopish"><svg><use href="#close"/></svg></button></div><div id="content"></div></dialog>
+<template id="alphabet"><p>Avvalgi va yangi yozuvdagi bosh va kichik harflar.</p><table><thead><tr><th>Avvalgi lotin</th><th>Yangi lotin</th><th>Misol</th></tr></thead><tbody>
+<tr><td>Oʻ oʻ</td><td>Ö ö</td><td>oʻrik → örik</td></tr>
+<tr><td>Gʻ gʻ</td><td>Ğ ğ</td><td>gʻisht → ğişt</td></tr>
+<tr><td>Sh sh</td><td>Ş ş</td><td>shamol → şamol</td></tr>
+<tr><td>Ch ch</td><td>Ç ç</td><td>choy → çoy</td></tr>
+</tbody></table><p>Tutuq belgisi (ʼ) va ng saqlanadi. Xorijiy so‘zlar ham o‘zgarishi mumkin. Natijani tekshirib oling.</p></template>
+<template id="about"><p>AlifboX o‘zbek tilining ikki lotin yozuvi orasida matn o‘giradigan ochiq kodli loyiha.</p><p>Matn yozishingiz bilan natija yangilanadi. Ikki strelkali tugma yo‘nalishni almashtiradi. «Tiklash» orqali asl matnga qaytishingiz mumkin.</p><p>Imlo qoidalari sinov bosqichida. Xorijiy so‘zlar va bahsli apostroflarni tekshirib oling.</p></template>
+<template id="privacy"><p>Matn Rust va WebAssembly yordamida brauzeringizda qayta ishlanadi. Ilova matnni serverga yubormaydi va brauzer omboriga yozmaydi.</p><p>Birinchi yuklashdan so‘ng oflayn ishlash uchun faqat ilova fayllari keshlanadi. Yuklash vaqtida server odatiy ulanish ma’lumotlarini, jumladan IP manzilni ko‘rishi mumkin.</p><p>Nusxalangan matn, yuklangan fayl va brauzer kengaytmalarini qurilmangiz boshqaradi.</p></template>
+</body></html>

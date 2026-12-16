@@ -1,0 +1,11 @@
+{
+  "name": "alifbox-corpus",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test validate.test.cjs && node validate.cjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}

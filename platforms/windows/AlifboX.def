@@ -1,0 +1,6 @@
+LIBRARY AlifboX
+EXPORTS
+ DllGetClassObject
+ DllCanUnloadNow
+ DllRegisterServer
+ DllUnregisterServer

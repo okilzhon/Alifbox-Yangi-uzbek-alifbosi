@@ -1,0 +1,7 @@
+body{background:#f4f6f3;color:#122925;font:1rem/1.5 system-ui;margin:0}
+main{max-width:42rem;margin:6vh auto;padding:1.5rem}
+strong,#status{color:#096d55}
+label{display:block;font-weight:600;margin:1.4rem 0}
+textarea,select{display:block;box-sizing:border-box;width:100%;padding:1rem;font:400 1.1rem/1.5 system-ui;border:1px solid #a3b6ae;border-radius:.6rem;color:inherit;margin-top:.4rem;background:white}
+textarea{min-height:7rem;resize:vertical}
+#result{background:#e3f1e9}
